@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catálogo iNova</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #000, #001f33);
+      color: white;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      border-bottom: 1px solid #00aaff;
+    }
+    header img {
+      max-width: 120px;
+      border-radius: 50%;
+      background: #fff;
+      padding: 5px;
+    }
+    h1 {
+      font-family: 'Times New Roman', serif;
+      margin: 10px 0 0;
+    }
+    .catalogo {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #111;
+      width: 300px;
+      height: 460px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    }
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .card h2 {
+      font-family: 'Times New Roman', serif;
+      margin: 10px;
+    }
+    .card p {
+      margin: 0 10px 10px;
+      color: #ccc;
+      flex-grow: 1;
+    }
+    .card .price {
+      font-weight: bold;
+      font-size: 1.2em;
+      margin: 0 10px 10px;
+    }
+    .btn {
+      background: linear-gradient(to right, #00aaff, #0066ff);
+      color: white;
+      text-decoration: none;
+      padding: 10px;
+      text-align: center;
+      border-radius: 0 0 10px 10px;
+      display: block;
+    }
+    .btn:hover {
+      background: linear-gradient(to right, #0099dd, #0055dd);
+    }
+    .placeholder {
+      background: #555;
+      color: #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 250px;
+      font-size: 1.2em;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.8em;
+      padding: 15px;
+      border-top: 1px solid #00aaff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://i.imgur.com/AWaa18w.png" alt="Logo iNova">
+    <h1>Catálogo iNova</h1>
+  </header>
+
+  <section class="catalogo">
+    <div class="card">
+      <img src="https://i.imgur.com/kOaD4Jp.jpeg" alt="Intercomunicador Y10">
+      <h2>Intercomunicador Y10</h2>
+      <p>Comunicação clara e prática para motociclistas, com iluminação RGB e bateria de longa duração.</p>
+      <div class="price">R$120</div>
+      <a class="btn" href="https://wa.me/5564992776321?text=Olá,%20tenho%20interesse%20no%20produto%20Intercomunicador%20Y10" target="_blank">Comprar Agora</a>
+    </div>
+    <div class="card">
+      <img src="https://i.imgur.com/tYtGKuE.jpeg" alt="Intercomunicador Y20 Max">
+      <h2>Intercomunicador Y20 Max</h2>
+      <p>Versão avançada com maior alcance, áudio premium, iluminação RGB e resistência à água.</p>
+      <div class="price">R$180</div>
+      <a class="btn" href="https://wa.me/5564992776321?text=Olá,%20tenho%20interesse%20no%20produto%20Intercomunicador%20Y20%20Max" target="_blank">Comprar Agora</a>
+    </div>
+    <div class="card">
+      <img src="https://i.imgur.com/gacYlBq.jpeg" alt="Bateria MagSafe">
+      <h2>Bateria MagSafe</h2>
+      <p>Carregamento sem fio rápido e seguro para iPhones compatíveis, design minimalista Apple.</p>
+      <div class="price">R$80</div>
+      <a class="btn" href="https://wa.me/5564992776321?text=Olá,%20tenho%20interesse%20no%20produto%20Bateria%20MagSafe" target="_blank">Comprar Agora</a>
+    </div>
+    <div class="card">
+      <img src="https://i.imgur.com/3oCxxom.jpeg" alt="Projetor Galáctico">
+      <h2>Projetor Galáctico</h2>
+      <p>Transforme qualquer ambiente com projeções imersivas de galáxias e estrelas.</p>
+      <div class="price">R$300</div>
+      <a class="btn" href="https://wa.me/5564992776321?text=Olá,%20tenho%20interesse%20no%20produto%20Projetor%20Galáctico" target="_blank">Comprar Agora</a>
+    </div>
+    <div class="card">
+      <img src="https://i.imgur.com/XUKRj66.jpeg" alt="Vap Portátil">
+      <h2>Vap Portátil</h2>
+      <p>Praticidade e potência para limpeza rápida e eficiente, onde você estiver.</p>
+      <div class="price">R$180</div>
+      <a class="btn" href="https://wa.me/5564992776321?text=Olá,%20tenho%20interesse%20no%20produto%20Vap%20Portátil" target="_blank">Comprar Agora</a>
+    </div>
+    <div class="card">
+      <img src="https://i.imgur.com/4jSqsq9.jpeg" alt="Carregador Lightning">
+      <h2>Carregador Lightning</h2>
+      <p>Carregamento rápido e seguro para dispositivos Apple com entrada Lightning.</p>
+      <div class="price">R$60</div>
+      <a class="btn" href="https://wa.me/5564992776321?text=Olá,%20tenho%20interesse%20no%20produto%20Carregador%20Lightning" target="_blank">Comprar Agora</a>
+    </div>
+    <div class="card">
+      <div class="placeholder">Imagem em breve</div>
+      <h2>Carregador Tipo C</h2>
+      <p>Carregador moderno com entrada tipo C, ideal para muitos dispositivos atuais.</p>
+      <div class="price">R$65</div>
+      <a class="btn" href="https://wa.me/5564992776321?text=Olá,%20tenho%20interesse%20no%20produto%20Carregador%20Tipo%20C" target="_blank">Comprar Agora</a>
+    </div>
+    <div class="card">
+      <div class="placeholder">Imagem em breve</div>
+      <h2>Balança Biopedância</h2>
+      <p>Indicador inteligente de composição corporal: peso, gordura, água e mais.</p>
+      <div class="price">R$80</div>
+      <a class="btn" href="https://wa.me/5564992776321?text=Olá,%20tenho%20interesse%20no%20produto%20Balança%20Biopedância" target="_blank">Comprar Agora</a>
+    </div>
+    <div class="card">
+      <div class="placeholder">Imagem em breve</div>
+      <h2>JBL Go 3</h2>
+      <p>Mini speaker Bluetooth potente com som cristalino e corpo resistente.</p>
+      <div class="price">R$85</div>
+      <a class="btn" href="https://wa.me/5564992776321?text=Olá,%20tenho%20interesse%20no%20produto%20JBL%20Go%203" target="_blank">Comprar Agora</a>
+    </div>
+  </section>
+
+  <footer>⚡ iNova – Tecnologia e Inovação em Rio Verde (GO)</footer>
+</body>
+</html>
